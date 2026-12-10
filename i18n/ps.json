@@ -71,7 +71,7 @@
 	"multimail-js-reauthentication-required": "تاسو بايد خپل هويت تاييد کړئ. په \"$1\" کليک کول به تاسو د ننوتلو فورمې ته ولېږي. وروسته له تاييد به تاسو بېرته دلته مخگرځ شئ.",
 	"right-multimail": "خپله زياتي برېښليک پته کتل او سمول",
 	"action-multimail": "خپله زياتي برېښليک پته کتل او سمول",
-	"apihelp-multimail-summary": "په [[Special:EmailAddresses]] کې د جاواسکريپټ لپاره  د کاريال‌مخبڼې‌بهير چلنوال",
+	"apihelp-multimail-summary": "په [[Special:EmailAddresses]] کې د جاواسکريپټ لپاره  د کاريال‌بهير‌مخبڼې چلنوال",
 	"apihelp-multimail-param-email": "برېښليک پته.",
 	"apihelp-multimail-param-id": "د اوسني کارن پورې اړوند دوهمې برېښليک پتې پېژند.",
 	"apihelp-multimail-param-mail-action": "دوهمې برېښليک پتې سره ترسره کېدونکې چاره.",
